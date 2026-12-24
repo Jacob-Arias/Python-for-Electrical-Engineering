@@ -22,7 +22,23 @@ This repository documents my independent study of Python and its applications in
 
 ## Projects
 
-This repository will be updated as engineering projects are completed. Each project will include documented source code, engineering objectives, and computational results.
+This portfolio is actively maintained and will be expanded as additional electrical engineering projects are completed.
+
+### 01 — Sinusoid Generator and Analyzer
+
+A computational analysis of sinusoidal voltage signals and
+their behavior across purely resistive electrical loads.
+
+**Engineering Concepts:**
+- Sinusoidal signal generation
+- RMS voltage and current
+- Instantaneous and average power
+- Energy dissipation through numerical integration
+- Time-domain waveform analysis
+
+**Technologies:** Python, NumPy, Matplotlib, JupyterLab
+
+[Project Documentation](01-Sinusoid-Generator-and-Analyzer/README.md) | [View Jupyter Notebook](01-Sinusoid-Generator-and-Analyzer/sinusoid_generator_and_analyzer.ipynb)
 
 ## Author
 
